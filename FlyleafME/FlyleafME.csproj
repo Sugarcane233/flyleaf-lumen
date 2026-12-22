@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Flyleaf.Controls.WPF</RootNamespace>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>FlyleafME</PackageId>
+    <FlyleafLibPackageVersionRange>[3.12.10,4.0.0)</FlyleafLibPackageVersionRange>
+    <Version>2.0.0-preview.11</Version>
+    <Authors>SuRGeoNix</Authors>
+    <Copyright>SuRGeoNix © 2026</Copyright>
+    <PackageLicenseExpression>LGPL-3.0-or-later</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/SuRGeoNix/Flyleaf</PackageProjectUrl>
+    <PackageIcon>Flyleaf.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>flyleaf flyleaflib flyleafme video audio wpf media player element control</PackageTags>
+    <Description>A customizable WPF media player control powered by FlyleafLib, with built-in playback controls, a media queue, and dockable panels.</Description>
+	<PackageReleaseNotes>
+		- Improve scrubbing in the Classic and Modern playback bars and add the opt-in InterruptSeeksWhileDragging option
+		- Show chapter titles after explicit chapter jumps and clear stale playback messages on seeks, input changes, playback end, and cancellation
+		- Let the current-item title use up to half the playback viewport in windowed and fullscreen modes, with an ellipsis for longer titles
+		- Show an insertion line when reordering the queue or dropping media into it, and append when no insertion point is available
+		- Add a per-entry YTDLP bypass flag and a queue hook that lets hosts skip YTDLP for direct streams and restore plugin state after opening
+		- Remember panel visibility separately for windowed and fullscreen modes, with one fullscreen auto-hide panel per edge
+		- Add resize handles for side overlays and fullscreen edge panels, and remember widths separately by layout and window mode
+		- Keep fullscreen edge panels clear of the title and playback bars and preserve windowed bounds for floating panels
+		- Show NVIDIA VSR controls across the Video tabs when available, align video track and processor details, and hide empty capture sections
+	</PackageReleaseNotes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Include="FlyleafLib" />
+    <Using Include="FlyleafLib.Controls.WPF" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FlyleafLib\FlyleafLib.csproj" />
+    <EmbeddedResource Include="Localization\zh-CN.txt" LogicalName="FlyleafME.Localization.zh-CN.txt" />
+    <None Include="..\Images\Flyleaf.png" Pack="true" PackagePath="" />
+    <None Update="README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>

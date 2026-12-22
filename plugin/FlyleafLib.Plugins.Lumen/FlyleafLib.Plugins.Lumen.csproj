@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>FlyleafLib.Plugins.Lumen</AssemblyName>
+    <RootNamespace>FlyleafLib.Plugins.Lumen</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\upstream\Flyleaf\FlyleafLib\FlyleafLib.csproj" Private="false" />
+  </ItemGroup>
+</Project>
